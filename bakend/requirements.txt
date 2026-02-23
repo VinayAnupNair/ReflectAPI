@@ -1,0 +1,9 @@
+FastAPI
+uvicorn
+sqlalchemy
+asyncpg
+alembic
+pydantic
+python-dotenv
+pytest
+httpx
